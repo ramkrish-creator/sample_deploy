@@ -9,7 +9,7 @@ function SessionMenu({ onSessionSelect }) {
     },
     {
       id: 'backend-devops',
-      title: 'Deployment 102',
+      title: 'Deployment 101',
       icon: '',
       description: 'Understand backend systems, servers, and deployment workflows',
       color: '#00d084'
